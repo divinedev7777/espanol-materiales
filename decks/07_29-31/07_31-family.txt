@@ -1,0 +1,31 @@
+#separator:semicolon
+#html:true
+rodzina;<b>la familia</b> — Mi familia es bastante grande.
+ojciec;<b>el padre</b> — Mi padre trabaja en un hospital.
+matka;<b>la madre</b> — Mi madre cocina muy bien.
+rodzice;<b>los padres</b> — Mis padres viven en Varsovia.
+syn;<b>el hijo</b> — Su hijo tiene cinco años.
+córka;<b>la hija</b> — Mi hija estudia en Madrid.
+dzieci (syn i córka);<b>los hijos</b> — Tienen tres hijos.
+brat;<b>el hermano</b> — Mi hermano es mayor que yo.
+siostra;<b>la hermana</b> — Mi hermana vive en Barcelona.
+rodzeństwo;<b>los hermanos</b> — Tengo dos hermanos.
+dziadek;<b>el abuelo</b> — Mi abuelo cuenta muchas historias.
+babcia;<b>la abuela</b> — La abuela prepara una tortilla estupenda.
+dziadkowie;<b>los abuelos</b> — Los fines de semana visitamos a los abuelos.
+wnuk;<b>el nieto</b> — Su nieto acaba de nacer.
+wnuczka;<b>la nieta</b> — La nieta se parece mucho a su abuela.
+wujek;<b>el tío</b> — Mi tío vive en Sevilla.
+ciocia;<b>la tía</b> — Mi tía nos invita a comer los domingos.
+kuzyn;<b>el primo</b> — Mi primo juega al fútbol.
+kuzynka;<b>la prima</b> — Mi prima estudia medicina.
+siostrzeniec / bratanek;<b>el sobrino</b> — Mi sobrino tiene ocho años.
+siostrzenica / bratanica;<b>la sobrina</b> — Mi sobrina va al colegio.
+mąż;<b>el marido</b> — Su marido es profesor.
+żona;<b>la mujer</b> — Mi mujer trabaja desde casa.
+teść;<b>el suegro</b> — Mi suegro es muy simpático.
+teściowa;<b>la suegra</b> — La suegra viene a cenar mañana.
+szwagier;<b>el cuñado</b> — Mi cuñado nos ayuda con la mudanza.
+szwagierka;<b>la cuñada</b> — Mi cuñada habla tres idiomas.
+zięć;<b>el yerno</b> — Su yerno es de Argentina.
+synowa;<b>la nuera</b> — Su nuera trabaja en un banco.

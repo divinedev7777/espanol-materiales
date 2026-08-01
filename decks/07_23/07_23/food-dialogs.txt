@@ -1,0 +1,30 @@
+#separator:semicolon
+#html:true
+Co podać?;¿Qué va a tomar?
+Czy mogę prosić o kartę dań?;¿Me trae la carta, por favor?
+Dla mnie kawa z mlekiem.;Para mí, un café con leche.
+Co Pan/Pani poleca?;¿Qué me recomienda?
+Chciałbym zarezerwować stolik dla dwóch osób.;Quisiera reservar una mesa para dos.
+Czy mają Państwo dania dnia?;¿Tienen menú del día?
+Rachunek, proszę.;La cuenta, por favor.
+Czy napiwek jest wliczony?;¿Está incluida la propina?
+Czy akceptujecie kartę?;¿Aceptan tarjeta?
+Czy może Pan/Pani przynieść więcej chleba?;¿Nos puede traer más pan?
+Gdzie są produkty nabiałowe?;¿Dónde están los lácteos?
+Czy mają Państwo promocje w tym tygodniu?;¿Tienen ofertas esta semana?
+Potrzebuję torby, proszę.;Necesito una bolsa, por favor.
+Ile to kosztuje?;¿Cuánto cuesta esto?
+Ile kosztuje kilogram jabłek?;¿A cómo está el kilo de manzanas?
+Gdzie jest kasa?;¿Dónde está la caja?
+Czy ma Pan/Pani drobne?;¿Tiene suelto?
+Czy mogę zapłacić kartą?;¿Puedo pagar con tarjeta?
+Szukam alejki z konserwami.;Estoy buscando el pasillo de las conservas.
+Czy mają Państwo produkty bezglutenowe?;¿Tienen productos sin gluten?
+Co zawiera to danie?;¿Qué lleva este plato?
+Jestem głodny/głodna.;Tengo hambre.
+Jestem spragniony/spragniona.;Tengo sed.
+Nie wiem, co zamówić.;No sé qué pedir.
+Czy mogę to spróbować?;¿Puedo probarlo?
+Idę kupić owoce.;Voy a comprar fruta.
+Chciałbym kilo pomidorów.;Deseo un kilo de tomates.
+Co podać? (w sklepie);¿Qué desea?

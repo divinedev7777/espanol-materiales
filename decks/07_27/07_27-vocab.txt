@@ -1,0 +1,28 @@
+#separator:semicolon
+#html:true
+słonecznik;el girasol
+obracać;girar
+słońce;el sol
+gra / zabawa;el juego
+zasady;las reglas
+kroki;los pasos
+pionek do gry;la ficha
+kostka do gry;el dado
+gracz;el jugador
+podróżnik;el viajero
+pole (takie na wsi);el campo
+wyjście;la salida
+pole na planszy do gry;la casilla
+wejście;la entrada
+rzucać (kostką);tirar (el dado)
+bułka z masłem;pan comido
+małe piwerko;una caña
+gruszka;la pera
+pies płci żeńskiej;la perra
+pies płci męskiej;el perro
+pączuszek (pieszczotliwie o osobach puszystych);gordi
+klatka piersiowa / pierś;el pecho
+kupować;comprar
+rzeczątko (drobiazg);una cosita
+napiwek;la propina
+reszta (pieniędzy);el cambio

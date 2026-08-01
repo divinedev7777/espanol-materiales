@@ -1,0 +1,31 @@
+#separator:semicolon
+#html:true
+nabiał;los lácteos
+jogurt;el yogur
+masło;la mantequilla
+ser;el queso
+jabłka;las manzanas
+banany;los plátanos
+pomarańcze;las naranjas
+sałata;la lechuga
+olej;el aceite
+tuńczyk;el atún
+paczka;el paquete
+sztuka;la unidad
+puszka;la lata
+butelka;la botella
+kilogram;el kilo
+tuzin;la docena
+torba;la bolsa
+targ;el mercado
+świeży;fresco
+mleko;la leche
+procent (%);el porcentaje
+produkty spożywcze;los alimentos
+szklanka;el vaso
+ilość;la cantidad
+pojemnik / opakowanie;el envase
+100 g;cien gramos de
+1/2 kg;medio kilo de
+1 kg;un kilo de
+1,5 kg;un kilo y medio de

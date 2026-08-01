@@ -1,0 +1,16 @@
+#separator:semicolon
+#html:true
+urodziny;<b>el cumpleaños</b> — Mañana es el cumpleaños de mi hermana.
+spełniać (obietnicę, marzenie);<b>cumplir</b> — Siempre cumplo mis promesas.
+kończyć lata (mieć urodziny);<b>cumplir años</b> — Mi abuelo cumple ochenta años en agosto.
+przed / naprzeciwko (położenie);<b>delante de</b> — El coche está delante de la casa.
+blisko;<b>cerca de</b> — Vivo cerca del parque.
+otwarty;<b>abierto</b> — El supermercado está abierto hasta las diez.
+spędzać (czas);<b>pasar</b> — Me gusta pasar el fin de semana en el campo.
+spędzać dni;<b>pasar los días</b> — Paso los días leyendo y paseando.
+zamierzać coś zrobić (czas przyszły bliski);<b>ir + a + infinitivo</b> — Voy a estudiar español esta tarde.
+już;<b>ya</b> — Ya he terminado el trabajo.
+wysyłać (wiadomości, maile, zdjęcia);<b>mandar</b> — Te mando las fotos por WhatsApp.
+czas;<b>el tiempo</b> — No tengo tiempo para salir hoy.
+pragnąć;<b>desear</b> — Deseo aprender a hablar bien español.
+za bardzo / zbyt dużo;<b>demasiado</b> — Hace demasiado calor en la calle.

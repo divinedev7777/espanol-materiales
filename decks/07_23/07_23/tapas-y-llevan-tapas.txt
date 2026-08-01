@@ -1,0 +1,27 @@
+#separator:semicolon
+#html:true
+jajka;los huevos
+cebula;la cebolla
+mięso;la carne
+kurczak;el pollo
+pomidory;los tomates
+czosnek;el ajo
+chleb;el pan
+ziemniaki;las patatas
+ryż;el arroz
+ryba;el pescado
+pikantne ziemniaki;las patatas bravas
+papryki;los pimientos
+krewetki;las gambas
+kiełbasa chorizo;el chorizo
+kalmary;los calamares
+pieczarki;los champiñones
+oliwki;las aceitunas
+ryba (żywa, w morzu);el pez
+owoce morza;los mariscos
+zupa;la sopa
+pszenica;el trigo
+fasolka szparagowa;las judías
+fasolka;los frijoles
+burak;la remolacha
+ogórek;el pepino

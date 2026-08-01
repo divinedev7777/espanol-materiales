@@ -1,0 +1,17 @@
+#separator:semicolon
+#html:true
+yo (querer);<b>quiero</b> — Quiero un café.
+tú (querer);<b>quieres</b> — ¿Quieres bailar?
+él / ella / usted (querer);<b>quiere</b> — Ella quiere viajar a España.
+nosotros / nosotras (querer);<b>queremos</b> — Queremos ver una película.
+vosotros / vosotras (querer);<b>queréis</b> — ¿Queréis salir esta noche?
+ellos / ellas / ustedes (querer);<b>quieren</b> — Quieren aprender español.
+yo (preferir);<b>prefiero</b> — Prefiero el té al café.
+tú (preferir);<b>prefieres</b> — ¿Prefieres la playa o la montaña?
+él / ella / usted (preferir);<b>prefiere</b> — Él prefiere trabajar por la mañana.
+nosotros / nosotras (preferir);<b>preferimos</b> — Preferimos quedarnos en casa.
+vosotros / vosotras (preferir);<b>preferís</b> — ¿Preferís el vino tinto o blanco?
+ellos / ellas / ustedes (preferir);<b>prefieren</b> — Prefieren viajar en tren.
+forma grzecznościowa "chciałbym" (querer, condicional);<b>quisiera</b> — Quisiera una mesa para dos, por favor.
+wolę coś (bardziej) niż coś innego;<b>prefiero X antes que Y</b> — Prefiero el café antes que el té.
+chcieć coś zrobić (+ bezokolicznik);<b>querer + infinitivo</b> — Quiero comprar un billete de tren.

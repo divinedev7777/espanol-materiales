@@ -1,0 +1,19 @@
+#separator:semicolon
+#html:true
+yo;<b>me gusta</b> — Me gusta el café.
+tú;<b>te gusta</b> — Te gusta la música.
+él / ella / usted;<b>le gusta</b> — Le gusta el fútbol.
+nosotros / nosotras;<b>nos gusta</b> — Nos gusta viajar.
+vosotros / vosotras;<b>os gusta</b> — Os gusta bailar.
+ellos / ellas / ustedes;<b>les gusta</b> — Les gusta la playa.
+yo (plural);<b>me gustan</b> — Me gustan los libros.
+tú (plural);<b>te gustan</b> — Te gustan las películas.
+él / ella / usted (plural);<b>le gustan</b> — Le gustan los deportes.
+nosotros / nosotras (plural);<b>nos gustan</b> — Nos gustan las playas.
+vosotros / vosotras (plural);<b>os gustan</b> — Os gustan los conciertos.
+ellos / ellas / ustedes (plural);<b>les gustan</b> — Les gustan las fiestas.
+ja też (potwierdzam to, co lubi rozmówca);<b>a mí también</b> — Me gusta el café. – A mí también.
+ja też nie (potwierdzam to, czego nie lubi rozmówca);<b>a mí tampoco</b> — No me gustan los lunes. – A mí tampoco.
+a ja tak (mam przeciwne zdanie do przeczenia rozmówcy);<b>a mí sí</b> — No me gustan los lunes. – Pues a mí sí.
+a ja nie (mam przeciwne zdanie do twierdzenia rozmówcy);<b>a mí no</b> — Me gustan los lunes. – Pues a mí no.
+wcale mnie to nie obchodzi;<b>no me importa un pepino</b> — No me importa un pepino el fútbol.
