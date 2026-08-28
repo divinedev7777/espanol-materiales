@@ -1,0 +1,9 @@
+#separator:semicolon
+#html:true
+radość;<b>la alegría</b> — Cuando te veo siento mucha alegría.
+smutek;<b>la tristeza</b> — El final de la película me dio mucha tristeza.
+strach;<b>el miedo</b> — Tengo miedo de conducir de noche.
+złość / gniew;<b>el enfado</b> — Su enfado duró toda la tarde.
+zaskoczenie / niespodzianka;<b>la sorpresa</b> — ¡Qué sorpresa verte aquí!
+obrzydzenie / wstręt;<b>el asco</b> — Este olor me da asco.
+mieć wrażenie / mieć przeczucie (że coś jest);<b>tener la sensación</b> — Tengo la sensación de que hoy va a llover.

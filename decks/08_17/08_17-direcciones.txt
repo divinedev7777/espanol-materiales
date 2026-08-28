@@ -1,0 +1,10 @@
+#separator:semicolon
+#html:true
+w prawo / na prawo;<b>a la derecha</b> — La farmacia está a la derecha.
+w lewo / na lewo;<b>a la izquierda</b> — Gira a la izquierda en el semáforo.
+prosto;<b>todo recto</b> — Sigue todo recto hasta la plaza.
+blisko (czegoś);<b>cerca de</b> — Vivo cerca del centro.
+daleko (od czegoś);<b>lejos de</b> — La estación está lejos de aquí.
+obok (czegoś);<b>al lado de</b> — El banco está al lado de la farmacia.
+naprzeciwko (czegoś);<b>enfrente de</b> — Mi casa está enfrente del parque.
+Gdzie jest...?;<b>¿Dónde está...?</b> — Perdona, ¿dónde está la zona peatonal?

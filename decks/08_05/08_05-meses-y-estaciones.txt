@@ -1,0 +1,30 @@
+#separator:semicolon
+#html:true
+styczeń;<b>enero</b> — En enero hace mucho frío en Polonia.
+luty;<b>febrero</b> — Mi cumpleaños es en febrero.
+marzec;<b>marzo</b> — En marzo empieza la primavera.
+kwiecień;<b>abril</b> — En abril llueve mucho.
+maj;<b>mayo</b> — Mayo es mi mes favorito.
+czerwiec;<b>junio</b> — Los niños terminan el colegio en junio.
+lipiec;<b>julio</b> — En julio vamos siempre a la playa.
+sierpień;<b>agosto</b> — En agosto media España está de vacaciones.
+wrzesień;<b>septiembre</b> — El curso empieza en septiembre.
+październik;<b>octubre</b> — En octubre las hojas cambian de color.
+listopad;<b>noviembre</b> — Noviembre es un mes gris y lluvioso.
+grudzień;<b>diciembre</b> — Pasamos la Navidad en diciembre con la familia.
+miesiąc;<b>el mes</b> — Este mes tengo mucho trabajo.
+rok;<b>el año</b> — Estudio español desde hace un año.
+pora roku;<b>la estación</b> — ¿Cuál es tu estación favorita?
+wiosna;<b>la primavera</b> — En primavera hay muchas flores en el parque.
+lato;<b>el verano</b> — En verano hace mucho calor en Madrid.
+jesień;<b>el otoño</b> — El otoño es mi estación preferida.
+zima;<b>el invierno</b> — En invierno nieva en las montañas.
+w styczniu / w lutym (przyimek przy miesiącach);<b>en enero</b> — Voy a Barcelona en enero.
+wiosną / latem (przyimek przy porach roku);<b>en primavera</b> — En primavera salgo a correr todos los días.
+W jakim miesiącu?;<b>¿En qué mes?</b> — ¿En qué mes es tu cumpleaños? En marzo.
+pierwszego maja (data);<b>el uno de mayo</b> — El uno de mayo es fiesta en España.
+Którego dziś mamy? (pytanie o datę);<b>¿Qué día es hoy?</b> — Hoy es el cinco de agosto.
+na początku miesiąca;<b>a principios de mes</b> — A principios de junio nos vamos de vacaciones.
+pod koniec miesiąca;<b>a finales de mes</b> — A finales de agosto vuelvo al trabajo.
+w zeszłym miesiącu;<b>el mes pasado</b> — El mes pasado estuve en Sevilla.
+w przyszłym miesiącu;<b>el mes que viene</b> — El mes que viene empiezo un curso nuevo.

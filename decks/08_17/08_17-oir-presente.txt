@@ -1,0 +1,8 @@
+#separator:semicolon
+#html:true
+yo (oír);<b>oigo</b> — Oigo música desde la calle.
+tú (oír);<b>oyes</b> — ¿Oyes ese ruido?
+él/ella/usted (oír);<b>oye</b> — Mi abuelo no oye bien.
+nosotros/nosotras (oír);<b>oímos</b> — No oímos nada desde aquí.
+vosotros/vosotras (oír);<b>oís</b> — ¿Vosotros oís al profesor?
+ellos/ellas/ustedes (oír);<b>oyen</b> — Los vecinos oyen la tele muy alta.

@@ -1,0 +1,9 @@
+#separator:semicolon
+#html:true
+jeść śniadanie;<b>desayunar</b> — Desayuno café con leche a las siete.
+jeść obiad / główny posiłek dnia w Hiszpanii;<b>comer</b> — Comemos sobre las dos y media.
+jeść lunch / obiad (bardziej formalne niż comer);<b>almorzar</b> — Almuerzo con mis compañeros en la oficina.
+lunch / obiad (rzeczownik);<b>el almuerzo</b> — El almuerzo dura solo media hora.
+jeść podwieczorek;<b>merendar</b> — Los niños meriendan fruta a las cinco.
+jeść kolację;<b>cenar</b> — Cenamos muy tarde, sobre las diez.
+oboczności w czasownikach posiłków (o-ue w almorzar, e-ie w merendar);<b>almuerzo, pero almorzamos</b> — Yo almuerzo a la una y meriendo a las seis.

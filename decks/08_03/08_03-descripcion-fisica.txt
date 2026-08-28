@@ -1,0 +1,26 @@
+#separator:semicolon
+#html:true
+być wysokim;<b>ser alto/a</b> — Mi hermano es muy alto.
+być niskim;<b>ser bajo/a</b> — Ella es bastante baja.
+być szczupłym;<b>ser delgado/a</b> — Mi amiga es muy delgada.
+być bardzo chudym;<b>estar flaco/a</b> — Está muy flaco desde que hace tanto deporte.
+mieć nadwagę / być grubym;<b>estar gordo/a</b> — Mi tío está un poco gordo.
+mieć dobrą sylwetkę, być wysportowanym;<b>tener buen tipo</b> — Va al gimnasio y tiene muy buen tipo.
+mieć długie włosy;<b>tener el pelo largo</b> — Mi hija tiene el pelo largo y rizado.
+mieć krótkie włosy;<b>tener el pelo corto</b> — Prefiero llevar el pelo corto en verano.
+mieć kręcone włosy;<b>tener el pelo rizado</b> — Mi hermana tiene el pelo rizado.
+mieć proste włosy;<b>tener el pelo liso</b> — Él tiene el pelo liso y negro.
+być łysym;<b>ser calvo</b> — Mi padre es calvo desde los cuarenta años.
+nosić brodę;<b>llevar barba</b> — Mi novio lleva barba.
+nosić wąsy;<b>llevar bigote</b> — El abuelo lleva bigote.
+nosić okulary;<b>llevar gafas</b> — Llevo gafas para leer.
+mieć piegi;<b>tener pecas</b> — Tiene pecas en la cara.
+być przystojnym;<b>ser guapo</b> — Es un chico muy guapo.
+być ładną, piękną;<b>ser guapa</b> — Es una mujer muy guapa.
+mieć tatuaż;<b>tener un tatuaje</b> — Tiene un tatuaje en el brazo.
+mieć zmarszczki;<b>tener arrugas</b> — Mi abuela tiene arrugas alrededor de los ojos.
+być opalonym;<b>estar bronceado/a</b> — Está muy bronceada después de las vacaciones.
+mieć bladą skórę;<b>tener la piel pálida</b> — Tiene la piel muy pálida.
+mieć śniadą skórę;<b>tener la piel morena</b> — Tiene la piel morena.
+być blondynem/blondynką;<b>ser rubio/a</b> — Su hermana es rubia.
+być brunetem/brunetką;<b>ser moreno/a</b> — Él es moreno con ojos oscuros.

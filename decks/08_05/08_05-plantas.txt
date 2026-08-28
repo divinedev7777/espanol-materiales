@@ -1,0 +1,22 @@
+#separator:semicolon
+#html:true
+roślina;<b>la planta</b> — Tengo muchas plantas en el balcón.
+drzewo;<b>el árbol</b> — Hay un árbol muy grande delante de mi casa.
+kwiat;<b>la flor</b> — Esta flor huele muy bien.
+trawa;<b>la hierba</b> — Los niños juegan en la hierba.
+trawnik;<b>el césped</b> — No se puede pisar el césped del parque.
+krzew / krzak;<b>el arbusto</b> — Detrás de la casa hay unos arbustos.
+gałąź;<b>la rama</b> — Un pájaro está en la rama del árbol.
+korzeń;<b>la raíz</b> — Las raíces de este árbol son muy profundas.
+nasiono / ziarno;<b>la semilla</b> — He plantado unas semillas en el jardín.
+las;<b>el bosque</b> — Los domingos paseamos por el bosque.
+ogród;<b>el jardín</b> — Mi abuela tiene un jardín precioso.
+park;<b>el parque</b> — Quedamos en el parque a las cinco.
+doniczka;<b>la maceta</b> — La planta está en una maceta azul.
+bukiet kwiatów;<b>el ramo de flores</b> — Le regalé un ramo de flores a mi madre.
+podlewać;<b>regar</b> — Tengo que regar las plantas todos los días.
+sadzić;<b>plantar</b> — Vamos a plantar un árbol en el jardín.
+rosnąć;<b>crecer</b> — Esta planta crece muy rápido.
+kwitnąć;<b>florecer</b> — Los almendros florecen en febrero.
+natura / przyroda;<b>la naturaleza</b> — Me encanta pasar tiempo en la naturaleza.
+ogrodnik / ogrodniczka;<b>el jardinero / la jardinera</b> — El jardinero viene una vez por semana.

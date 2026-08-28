@@ -1,0 +1,14 @@
+#separator:semicolon
+#html:true
+wspominać / wymienić (coś w rozmowie);<b>mencionar</b> — El guía menciona tres museos importantes.
+zmieniać / wymieniać;<b>cambiar</b> — Quiero cambiar de trabajo.
+wydawać się / wyglądać na;<b>parecer</b> — Este barrio parece muy tranquilo.
+trudny / trudne;<b>difícil</b> — El español no es difícil.
+lepszy / lepiej;<b>mejor</b> — Este bar es mejor que aquel.
+świetnie / super (typowe dla Argentyny);<b>bárbaro</b> — ¡Bárbaro, nos vemos el sábado!
+może / być może;<b>quizá</b> — Quizá vamos al mercado de artesanía.
+napić się lub przekąsić coś na mieście;<b>tomar algo</b> — ¿Vamos a tomar algo después del paseo?
+stary (o rzeczy lub osobie);<b>viejo</b> — Este edificio es muy viejo.
+dusza;<b>el alma</b> — Esta ciudad tiene alma.
+sieć (internet, sieć połączeń);<b>la red</b> — No hay red en el metro.
+prawie;<b>casi</b> — Casi siempre voy a pie.

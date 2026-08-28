@@ -1,0 +1,5 @@
+#separator:semicolon
+#html:true
+obcokrajowcy;<b>los extranjeros</b> — En mi barrio viven muchos extranjeros.
+czyli / to znaczy (potoczne "no tak jakby");<b>o sea</b> — Trabajo de noche, o sea que duermo de día.
+zalety / korzyści;<b>las ventajas</b> — Vivir en el centro tiene muchas ventajas.

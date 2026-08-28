@@ -1,0 +1,15 @@
+#separator:semicolon
+#html:true
+budzik;<b>el despertador</b> — Pongo el despertador a las seis.
+myć zęby;<b>lavarse los dientes</b> — Me lavo los dientes después de cada comida.
+czesać się;<b>peinarse</b> — Me peino delante del espejo.
+golić się;<b>afeitarse</b> — Me afeito cada dos días.
+robić makijaż / malować się;<b>maquillarse</b> — Se maquilla antes de salir.
+ścielić łóżko;<b>hacer la cama</b> — Hago la cama nada más levantarme.
+zasypiać;<b>dormirse</b> — Me duermo viendo la tele.
+odpoczywać;<b>descansar</b> — Descanso un rato después de comer.
+mieć w zwyczaju coś robić;<b>soler + infinitivo</b> — Suelo ir al trabajo en metro.
+sprzątać / ogarniać mieszkanie;<b>recoger la casa</b> — Recojo la casa antes de irme a dormir.
+późno;<b>tarde</b> — Los fines de semana me acuesto tarde.
+codzienna rutyna;<b>la rutina diaria</b> — Mi rutina diaria es siempre igual.
+nastawiać pranie;<b>poner la lavadora</b> — Pongo la lavadora los sábados por la mañana.

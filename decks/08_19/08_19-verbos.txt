@@ -1,0 +1,10 @@
+#separator:semicolon
+#html:true
+grać / bawić się;<b>jugar</b> — Los niños juegan en el parque.
+płacić;<b>pagar</b> — ¿Pagamos con tarjeta?
+zakładać na siebie (ubranie) / stawać się (o stanie);<b>ponerse</b> — Me pongo el abrigo porque hace frío.
+bić się / kłócić się;<b>pelear</b> — Mis hermanos pelean por todo.
+wyleczyć się / wyzdrowieć;<b>curarse</b> — Con este jarabe te curas en dos días.
+zgadzać się (z kimś);<b>estar de acuerdo</b> — No estoy de acuerdo contigo.
+zaczynać;<b>empezar</b> — La clase empieza a las nueve.
+otaczać / okrążać;<b>rodear</b> — Las montañas rodean el pueblo.

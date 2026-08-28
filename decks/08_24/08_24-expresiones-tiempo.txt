@@ -1,0 +1,17 @@
+#separator:semicolon
+#html:true
+rzadko / mało razy;<b>pocas veces</b> — Voy al cine pocas veces.
+bez pośpiechu;<b>sin prisa</b> — Los domingos desayuno sin prisa.
+wcześnie;<b>temprano</b> — Me levanto muy temprano entre semana.
+zawsze;<b>siempre</b> — Siempre desayuno antes de salir de casa.
+zwykle / normalnie;<b>normalmente</b> — Normalmente me acuesto sobre las once.
+często;<b>a menudo</b> — A menudo ceno con mi familia.
+czasami;<b>a veces</b> — A veces me ducho por la noche.
+od czasu do czasu;<b>de vez en cuando</b> — De vez en cuando salgo a correr.
+prawie nigdy;<b>casi nunca</b> — Casi nunca veo la tele.
+nigdy;<b>nunca</b> — Nunca me levanto antes de las siete.
+codziennie;<b>todos los días</b> — Todos los días voy al trabajo en metro.
+w tygodniu (od poniedziałku do piątku);<b>entre semana</b> — Entre semana me levanto a las seis.
+przed / po (+ bezokolicznik);<b>antes de / después de</b> — Me lavo los dientes después de desayunar.
+wkrótce / wcześnie (o powrocie, wyjściu - inaczej niż temprano o porze dnia);<b>pronto</b> — Hoy vuelvo pronto a casa.
+koło ósmej (przybliżona godzina);<b>sobre las ocho</b> — Salgo de casa sobre las ocho.

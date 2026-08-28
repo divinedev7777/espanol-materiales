@@ -1,0 +1,12 @@
+#separator:semicolon
+#html:true
+bliźniak / bliźniaczka (jednojajowy, identyczny);<b>el gemelo / la gemela</b> — Mi hermano y yo somos gemelos.
+bliźniak / bliźniaczka (dwujajowy, nieidentyczny);<b>el mellizo / la melliza</b> — Sus hijas son mellizas pero no se parecen nada.
+być bliźniakami;<b>ser gemelos</b> — Ana y Marta son gemelas.
+trojaczki;<b>los trillizos</b> — En esa familia han nacido trillizos.
+kiedy (pytanie);<b>¿cuándo?</b> — ¿Cuándo llega tu tren?
+kiedy (spójnik, bez akcentu, w zdaniu twierdzącym);<b>cuando</b> — Cuando llego a casa, preparo la cena.
+Od kiedy?;<b>¿desde cuándo?</b> — ¿Desde cuándo vives en Madrid?
+Do kiedy?;<b>¿hasta cuándo?</b> — ¿Hasta cuándo te quedas en España?
+kiedykolwiek / obojętnie kiedy;<b>cuando quieras</b> — Ven a verme cuando quieras.
+za każdym razem gdy;<b>cada vez que</b> — Cada vez que voy a Sevilla, como pescado.

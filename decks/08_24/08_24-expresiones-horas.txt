@@ -1,0 +1,12 @@
+#separator:semicolon
+#html:true
+Która jest godzina? (pytanie);<b>¿Qué hora es?</b> — ¿Qué hora es? Son las diez y veinte.
+jest pierwsza - jedyna godzina w liczbie pojedynczej;<b>Es la una</b> — Es la una y media de la tarde.
+jest druga (i każda kolejna godzina - liczba mnoga);<b>Son las dos</b> — Son las tres y cuarto.
+punkt / równo (o pełnej godzinie);<b>en punto</b> — Son las nueve en punto.
+kwadrans po;<b>y cuarto</b> — Son las cinco y cuarto.
+wpół do (dosłownie "i pół");<b>y media</b> — Son las ocho y media.
+za kwadrans;<b>menos cuarto</b> — Son las siete menos cuarto.
+zasada - do połowy godziny mówimy "y", po połowie "menos" (odejmujemy od następnej godziny);<b>y cinco, y media, menos veinticinco, menos cinco</b> — Son las seis y veinte, pero son las siete menos veinte.<br><img src="08_24-horas-reloj.png">
+rano / po południu / wieczorem (dodawane po godzinie);<b>de la mañana, de la tarde, de la noche</b> — Son las nueve de la mañana y las nueve de la noche.
+o której? / o godzinie (nie mylić z "która jest godzina");<b>¿A qué hora...? - a las ocho</b> — ¿A qué hora sales de casa? A las ocho y cuarto.

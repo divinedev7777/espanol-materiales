@@ -1,0 +1,10 @@
+#separator:semicolon
+#html:true
+iść / jechać (dokądś);<b>ir</b> — Voy a la zona peatonal.
+przyjść / przyjechać (tutaj, do rozmówcy);<b>venir</b> — ¿Vienes conmigo al centro?
+wychodzić / iść sobie (stąd);<b>irse</b> — Ya es tarde, me voy.
+chodzić / iść pieszo;<b>caminar</b> — Caminamos media hora hasta el centro.
+ruszać czymś / przesuwać coś;<b>mover</b> — ¿Puedes mover la silla?
+ruszać się / przemieszczać się;<b>moverse</b> — No te muevas, hay una foto.
+przejść się / pójść na spacer;<b>dar un paseo</b> — Después de cenar damos un paseo.
+przejść się / zrobić rundkę (krótkie wyjście bez celu);<b>dar una vuelta</b> — ¿Damos una vuelta por el barrio?

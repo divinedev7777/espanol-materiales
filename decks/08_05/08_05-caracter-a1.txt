@@ -1,0 +1,35 @@
+#separator:semicolon
+#html:true
+być leniwym;<b>ser vago/a</b> — Mi hermano es muy vago y nunca ayuda en casa.
+być pracowitym;<b>ser trabajador/a</b> — Ana es muy trabajadora y estudia todos los días.
+być sympatycznym;<b>ser simpático/a</b> — Tu profesor es muy simpático.
+być niesympatycznym;<b>ser antipático/a</b> — El camarero de ese bar es un poco antipático.
+być uprzejmym / miłym;<b>ser amable</b> — La vecina siempre es muy amable conmigo.
+być wesołym / pogodnym;<b>ser alegre</b> — Mi abuela es una mujer muy alegre.
+być poważnym;<b>ser serio/a</b> — Mi jefe es serio pero justo.
+być nieśmiałym;<b>ser tímido/a</b> — De niño era muy tímido.
+być otwartym / towarzyskim;<b>ser abierto/a</b> — Los españoles son muy abiertos.
+być gadatliwym;<b>ser hablador/a</b> — Mi tía es muy habladora.
+być małomównym / cichym;<b>ser callado/a</b> — Mi compañero de piso es bastante callado.
+być inteligentnym;<b>ser inteligente</b> — Tu hija es muy inteligente.
+być głupim;<b>ser tonto/a</b> — No seas tonto y pide ayuda.
+być hojnym;<b>ser generoso/a</b> — Es muy generoso con sus amigos.
+być skąpym;<b>ser tacaño/a</b> — No quiere pagar nada porque es muy tacaño.
+być egoistą;<b>ser egoísta</b> — A veces mi hermano es un poco egoísta.
+być uczciwym;<b>ser honesto/a</b> — Es una persona honesta y sincera.
+być odpowiedzialnym;<b>ser responsable</b> — Mi hija es muy responsable con sus deberes.
+być cierpliwym;<b>ser paciente</b> — Hay que ser paciente para aprender un idioma.
+być niecierpliwym;<b>ser impaciente</b> — Soy muy impaciente cuando espero el autobús.
+być spokojnym / opanowanym;<b>ser tranquilo/a</b> — Mi padre es un hombre tranquilo.
+być nerwowym;<b>ser nervioso/a</b> — Es muy nervioso antes de los exámenes.
+być zabawnym / wesołkiem;<b>ser divertido/a</b> — Tus amigos son muy divertidos.
+być nudnym;<b>ser aburrido/a</b> — Esa película es aburrida y el actor también.
+być optymistą;<b>ser optimista</b> — Siempre es optimista aunque las cosas vayan mal.
+być pesymistą;<b>ser pesimista</b> — No seas tan pesimista, todo va a salir bien.
+być odważnym;<b>ser valiente</b> — Es muy valiente y no tiene miedo de nada.
+być czułym / serdecznym;<b>ser cariñoso/a</b> — Mi novia es muy cariñosa.
+być źle wychowanym;<b>ser maleducado/a</b> — Ese chico es muy maleducado con los mayores.
+być dobrze wychowanym / grzecznym;<b>ser educado/a</b> — Sus hijos son muy educados.
+mieć dobry charakter;<b>tener buen carácter</b> — Mi hermana tiene muy buen carácter.
+mieć zły charakter / być wybuchowym;<b>tener mal carácter</b> — Cuidado con él porque tiene mal carácter.
+Jaki on / ona jest? (pytanie o charakter);<b>¿Cómo es?</b> — ¿Cómo es tu jefe? Es simpático pero muy serio.

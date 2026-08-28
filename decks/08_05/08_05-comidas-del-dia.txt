@@ -1,0 +1,24 @@
+#separator:semicolon
+#html:true
+jeść śniadanie (czasownik);<b>desayunar</b> — Desayuno café con leche y tostadas.
+śniadanie (rzeczownik);<b>el desayuno</b> — El desayuno está listo.
+jeść obiad / główny posiłek dnia w Hiszpanii (czasownik);<b>comer</b> — En España se come sobre las dos y media.
+obiad / główny posiłek dnia (rzeczownik);<b>la comida</b> — La comida es a las tres en casa de mis suegros.
+jeść lunch / obiad (wariant regionalny i bardziej formalny niż comer);<b>almorzar</b> — Hoy almuerzo con mis compañeros de trabajo.
+lunch / obiad (rzeczownik);<b>el almuerzo</b> — El almuerzo dura una hora.
+jeść kolację (czasownik);<b>cenar</b> — Cenamos muy tarde, sobre las diez.
+kolacja (rzeczownik);<b>la cena</b> — La cena es ligera.
+jeść podwieczorek (czasownik);<b>merendar</b> — Los niños meriendan un bocadillo al salir del colegio.
+podwieczorek (rzeczownik);<b>la merienda</b> — De merienda tomo fruta.
+posiłek;<b>la comida</b> — Hago tres comidas al día.
+uwaga - w Hiszpanii "comer" to obiad w środku dnia, a nie ogólne "jeść";<b>comer</b> — ¿A qué hora comes? Sobre las dos.
+jeść coś na śniadanie (konstrukcja z dopełnieniem);<b>desayunar algo</b> — Desayuno fruta y un yogur.
+zjeść coś na obiad (konstrukcja z de);<b>de comida</b> — De comida tenemos paella.
+zjeść coś na kolację (konstrukcja z de);<b>de cena</b> — De cena hay sopa y tortilla.
+wyjść na obiad / kolację do restauracji;<b>salir a comer</b> — El sábado salimos a cenar fuera.
+zjeść coś / napić się czegoś (bardzo częste w barze);<b>tomar algo</b> — ¿Tomamos algo antes de comer?
+O której jesz śniadanie?;<b>¿A qué hora desayunas?</b> — Desayuno a las siete y media.
+Co jadłeś na obiad? (potocznie, o dziś);<b>¿Qué has comido?</b> — He comido arroz con pollo.
+przed jedzeniem;<b>antes de comer</b> — Me lavo las manos antes de comer.
+po jedzeniu;<b>después de comer</b> — Después de comer tomamos un café.
+mieć głód / być głodnym;<b>tener hambre</b> — Tengo mucha hambre, ¿cuándo cenamos?

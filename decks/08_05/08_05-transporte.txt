@@ -1,0 +1,27 @@
+#separator:semicolon
+#html:true
+przystanek autobusowy;<b>la parada de autobús</b> — Te espero en la parada de autobús.
+przystanek (ogólnie);<b>la parada</b> — La próxima parada es la mía.
+stacja (kolejowa);<b>la estación de tren</b> — La estación de tren está cerca del centro.
+stacja metra;<b>la estación de metro</b> — Hay una estación de metro al lado de mi casa.
+dworzec autobusowy;<b>la estación de autobuses</b> — El autocar sale de la estación de autobuses.
+autobus;<b>el autobús</b> — Voy al trabajo en autobús.
+autokar (dalekobieżny);<b>el autocar</b> — Vamos a Valencia en autocar.
+pociąg;<b>el tren</b> — El tren a Madrid sale a las ocho.
+metro;<b>el metro</b> — En Barcelona el metro es muy rápido.
+tramwaj;<b>el tranvía</b> — El tranvía pasa cada diez minutos.
+bilet;<b>el billete</b> — Necesito un billete de ida y vuelta.
+bilet w jedną stronę;<b>el billete de ida</b> — Quiero un billete de ida a Sevilla.
+peron;<b>el andén</b> — El tren sale del andén número tres.
+rozkład jazdy;<b>el horario</b> — ¿Sabes el horario de los autobuses?
+linia (autobusu, metra);<b>la línea</b> — Tienes que coger la línea cuatro.
+wsiąść (do autobusu, pociągu);<b>subir al autobús</b> — Subo al autobús en la plaza.
+wysiąść (z autobusu, pociągu);<b>bajar del tren</b> — Bajo del tren en la última parada.
+złapać / wsiąść w (autobus, metro) - najczęstszy czasownik w Hiszpanii;<b>coger</b> — Cojo el metro todos los días.
+przesiąść się;<b>hacer transbordo</b> — Tienes que hacer transbordo en la próxima estación.
+jechać czymś (środek transportu);<b>ir en autobús</b> — Voy en autobús porque no tengo coche.
+iść pieszo;<b>ir a pie</b> — La estación está cerca, voy a pie.
+Ile przystanków?;<b>¿Cuántas paradas?</b> — ¿Cuántas paradas hay hasta el centro?
+Gdzie jest przystanek?;<b>¿Dónde está la parada?</b> — Perdona, ¿dónde está la parada del autobús?
+odjeżdżać / wyjeżdżać;<b>salir</b> — El próximo tren sale a las diez y media.
+przyjeżdżać;<b>llegar</b> — El autobús llega a las siete.

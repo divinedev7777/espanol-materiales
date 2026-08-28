@@ -1,0 +1,10 @@
+#separator:semicolon
+#html:true
+tamten / ten (blisko ciebie, rodzaj męski);<b>ese</b> — Ese bar de ahí es muy bueno.
+to (rzecz nienazwana lub cała sytuacja);<b>eso</b> — Eso no me parece bien.
+tamta / ta (blisko ciebie, rodzaj żeński);<b>esa</b> — Esa tienda vende artesanía.
+tamci / ci (blisko ciebie, rodzaj męski, liczba mnoga);<b>esos</b> — Esos chicos son de Argentina.
+tamte / te (blisko ciebie, rodzaj żeński, liczba mnoga);<b>esas</b> — Esas casas son muy viejas.
+tutaj (przy mnie);<b>aquí</b> — Aquí está la parada del autobús.
+tam (blisko ciebie);<b>ahí</b> — Ahí, al lado del semáforo, hay una farmacia.
+tam (daleko od nas obojga);<b>allí</b> — Allí, en las afueras, hay un mercado.

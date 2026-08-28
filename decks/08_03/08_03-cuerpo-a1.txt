@@ -1,0 +1,26 @@
+#separator:semicolon
+#html:true
+głowa;<b>la cabeza</b> — Me duele la cabeza.
+włosy;<b>el pelo</b> — Tengo el pelo largo.
+twarz;<b>la cara</b> — Tiene la cara redonda.
+czoło;<b>la frente</b> — Se tocó la frente.
+oczy;<b>los ojos</b> — Tiene los ojos verdes.
+brwi;<b>las cejas</b> — Tiene las cejas muy pobladas.
+rzęsy;<b>las pestañas</b> — Tiene las pestañas muy largas.
+nos;<b>la nariz</b> — Le duele la nariz.
+usta;<b>la boca</b> — Abre la boca, por favor.
+wargi;<b>los labios</b> — Tiene los labios finos.
+zęby;<b>los dientes</b> — Me lavo los dientes cada día.
+język;<b>la lengua</b> — Me quemé la lengua con el café.
+uszy;<b>las orejas</b> — Tiene las orejas pequeñas.
+szyja;<b>el cuello</b> — Llevo una bufanda en el cuello.
+ramiona / barki;<b>los hombros</b> — Le duelen los hombros.
+klatka piersiowa;<b>el pecho</b> — Le duele el pecho.
+ramię (kończyna górna);<b>el brazo</b> — Se rompió el brazo jugando al fútbol.
+dłoń / ręka;<b>la mano</b> — Dame la mano.
+palce (u ręki);<b>los dedos</b> — Tiene los dedos muy largos.
+brzuch;<b>la barriga</b> — Me duele la barriga.
+noga;<b>la pierna</b> — Tiene las piernas largas.
+kolano;<b>la rodilla</b> — Se hizo daño en la rodilla.
+stopa;<b>el pie</b> — Me duelen los pies.
+skóra;<b>la piel</b> — Tiene la piel muy blanca.

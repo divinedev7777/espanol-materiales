@@ -1,0 +1,8 @@
+#separator:semicolon
+#html:true
+pas ruchu;<b>el carril</b> — Esta autopista tiene tres carriles.
+droga / szosa;<b>la carretera</b> — La carretera a Valencia está cortada.
+korek / zator drogowy;<b>el embotellamiento</b> — Por la mañana hay embotellamientos en toda la ciudad.
+przemieszczać się / dojeżdżać;<b>desplazarse</b> — Me desplazo al trabajo en bici.
+wygodnie / komfortowo;<b>cómodamente</b> — En el tren puedes viajar cómodamente.
+trasa / szlak;<b>la ruta</b> — Esta ruta es la más rápida.

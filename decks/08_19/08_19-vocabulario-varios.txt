@@ -1,0 +1,11 @@
+#separator:semicolon
+#html:true
+poza tym / oprócz tego;<b>además</b> — Es barato y además está muy cerca.
+przede wszystkim / zwłaszcza;<b>sobre todo</b> — Me gusta viajar, sobre todo en verano.
+ile (pytanie o ilość);<b>cuánto</b> — ¿Cuánto cuesta este billete?
+łatwiej;<b>más fácil</b> — En metro es más fácil llegar al centro.
+żart / dowcip;<b>la broma</b> — Era solo una broma.
+żarcik (zdrobnienie od broma);<b>la bromita</b> — Déjate de bromitas, hablo en serio.
+ogłoszenie / reklama;<b>el anuncio</b> — Vi un anuncio de trabajo en internet.
+dookoła / wokół;<b>alrededor</b> — Hay muchas tiendas alrededor de la plaza.
+niezapomniany;<b>inolvidable</b> — Fue un viaje inolvidable.

@@ -1,0 +1,9 @@
+#separator:semicolon
+#html:true
+przewodnik / przewodniczka (osoba);<b>el guía / la guía</b> — El guía nos enseña la ciudad.
+przewodnik (książka);<b>la guía</b> — Compro una guía de Barcelona.
+strefa dla pieszych / deptak;<b>la zona peatonal</b> — El centro es todo zona peatonal.
+rękodzieło / rzemiosło artystyczne;<b>la artesanía</b> — Me gusta la artesanía de esta región.
+korek uliczny;<b>el atasco</b> — Hay un atasco enorme en la entrada de la ciudad.
+obrzeża / przedmieścia miasta;<b>las afueras de la ciudad</b> — Vivo en las afueras de la ciudad.
+na zewnątrz;<b>afuera</b> — Los niños juegan afuera.

@@ -1,0 +1,9 @@
+#separator:semicolon
+#html:true
+brać prysznic;<b>ducharse</b> — Me ducho por la mañana antes de desayunar.
+budzić się;<b>despertarse</b> — Me despierto a las seis y media.
+wstawać (z łóżka);<b>levantarse</b> — Me levanto enseguida y abro la ventana.
+ubierać się;<b>vestirse</b> — Me visto rápido porque llego tarde.
+kłaść się spać;<b>acostarse</b> — Me acuesto sobre las once entre semana.
+różnica levantar / levantarse (podnosić coś vs wstawać);<b>levantar algo, pero levantarse</b> — Levanto la maleta y después me levanto del sofá.
+oboczności w czasownikach rutyny (e-ie, e-i, o-ue);<b>me despierto, me visto, me acuesto</b> — Me despierto tarde, me visto y me acuesto pronto.

@@ -1,0 +1,7 @@
+#separator:semicolon
+#html:true
+pies;<b>el perro</b> — Mi perro se llama Bruno.
+kot;<b>el gato</b> — El gato duerme en el sofá.
+ptak;<b>el pájaro</b> — Hay un pájaro en el balcón.
+koń;<b>el caballo</b> — En el campo hay tres caballos.
+ryba (żywa, w wodzie);<b>el pez</b> — En el río hay muchos peces.

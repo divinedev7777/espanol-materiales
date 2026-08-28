@@ -1,0 +1,18 @@
+#separator:semicolon
+#html:true
+zwyczaj / przyzwyczajenie;<b>la costumbre</b> — Tenemos la costumbre de cenar tarde en España.
+zarówno … jak i … (podwójne porównanie);<b>tanto … como …</b> — Me gusta tanto la playa como la montaña.
+przekąski (meksykańskie, sprzedawane np. na targu);<b>los antojitos</b> — En el mercado venden antojitos deliciosos.
+na sprzedaż / sprzedaje się;<b>se vende</b> — Se vende esta casa desde hace un mes.
+na wynos;<b>para llevar</b> — Quiero un café para llevar, por favor.
+z wyprzedzeniem, bez pośpiechu;<b>con tiempo</b> — Es mejor salir con tiempo para no llegar tarde.
+nadziewana / wypełniona (o jedzeniu);<b>rellena</b> — Quiero una empanada rellena de carne.
+kukurydza;<b>el maíz</b> — El maíz es un ingrediente básico en la cocina mexicana.
+tamal (meksykańska potrawa z ciasta kukurydzianego, gotowana w liściu);<b>el tamal</b> — Mi abuela prepara tamales para las fiestas.
+liść;<b>la hoja</b> — Los tamales se envuelven en una hoja de maíz.
+nosić / nieść / zabierać ze sobą;<b>llevar</b> — Voy a llevar el paraguas porque va a llover.
+stacja benzynowa;<b>la gasolinera</b> — Pararemos en la gasolinera para repostar.
+chudy / chuderlawy;<b>flaco/a</b> — Mi primo está muy flaco después de la dieta.
+rysunki;<b>los dibujos</b> — Los dibujos de mi hijo están en la nevera.
+rysować;<b>dibujar</b> — Me encanta dibujar paisajes en mi tiempo libre.
+ważyć;<b>pesar</b> — ¿Cuánto pesa esta maleta?

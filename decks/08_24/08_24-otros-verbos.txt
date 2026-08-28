@@ -1,0 +1,7 @@
+#separator:semicolon
+#html:true
+wracać;<b>volver</b> — Vuelvo a casa sobre las seis.
+kłaść / umieszczać / układać;<b>colocar</b> — Coloco los libros en la estantería.
+podnosić / unosić;<b>levantar</b> — Levanta la mano si tienes una pregunta.
+wychodzę z domu;<b>salgo de casa</b> — Salgo de casa a las ocho menos cuarto.
+robić coś znowu (konstrukcja z volver);<b>volver a + infinitivo</b> — Vuelvo a leer el mismo libro.

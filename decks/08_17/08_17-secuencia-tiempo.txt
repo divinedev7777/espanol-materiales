@@ -1,0 +1,10 @@
+#separator:semicolon
+#html:true
+najpierw / po pierwsze;<b>primero</b> — Primero desayuno y luego salgo de casa.
+potem / później;<b>luego</b> — Vamos al centro y luego damos una vuelta.
+potem / po tym;<b>después</b> — Trabajo hasta las cinco y después voy a casa.
+na końcu / na koniec;<b>al final</b> — Al final decidimos quedarnos en casa.
+przedtem / wcześniej;<b>antes</b> — Ahora vivo aquí, antes vivía en Polonia.
+przed (czymś);<b>antes de</b> — Antes de cenar doy un paseo.
+po (czymś);<b>después de</b> — Después del trabajo tomamos algo.
+teraz;<b>ahora</b> — Ahora no puedo, estoy ocupado.

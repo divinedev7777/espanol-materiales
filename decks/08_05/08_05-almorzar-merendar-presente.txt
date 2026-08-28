@@ -1,0 +1,17 @@
+#separator:semicolon
+#html:true
+yo (almorzar);<b>almuerzo</b> — Almuerzo en la oficina todos los días.
+tú (almorzar);<b>almuerzas</b> — ¿A qué hora almuerzas normalmente?
+él/ella/usted (almorzar);<b>almuerza</b> — Mi jefe almuerza siempre a las dos.
+nosotros/nosotras (almorzar);<b>almorzamos</b> — Los domingos almorzamos en casa de mis padres.
+vosotros/vosotras (almorzar);<b>almorzáis</b> — ¿Vosotros almorzáis en el bar de al lado?
+ellos/ellas/ustedes (almorzar);<b>almuerzan</b> — Mis compañeros almuerzan muy rápido.
+yo (merendar);<b>meriendo</b> — Meriendo un bocadillo sobre las seis.
+tú (merendar);<b>meriendas</b> — ¿Tú meriendas algo por la tarde?
+él/ella/usted (merendar);<b>merienda</b> — Mi hija merienda fruta después del colegio.
+nosotros/nosotras (merendar);<b>merendamos</b> — Merendamos chocolate con churros.
+vosotros/vosotras (merendar);<b>merendáis</b> — ¿Qué merendáis los niños y tú?
+ellos/ellas/ustedes (merendar);<b>meriendan</b> — Los niños meriendan en el parque.
+oboczność o-ue w almorzar (nie występuje w nosotros i vosotros);<b>almuerzo, pero almorzamos</b> — Yo almuerzo tarde, pero nosotros almorzamos a la una.
+oboczność e-ie w merendar (nie występuje w nosotros i vosotros);<b>meriendo, pero merendamos</b> — Yo meriendo a las cinco, pero merendamos juntos los domingos.
+czasowniki regularne - desayunar i cenar odmieniają się bez obocznych;<b>desayuno, cenas, cena, cenamos, cenáis, cenan</b> — Desayuno temprano y ceno tarde.
